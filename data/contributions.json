@@ -1,17 +1,17 @@
 {
  "username": "AbdoEllafi04",
- "generated_at": "2026-12-01T19:03:44Z",
+ "generated_at": "2026-12-02T19:00:15Z",
  "range": {
   "start": "2025-11-30",
-  "end": "2026-12-01"
+  "end": "2026-12-02"
  },
- "total": 2123,
- "active_days": 279,
+ "total": 2124,
+ "active_days": 280,
  "avg_per_active_day": 7.6,
  "current_streak": {
-  "length": 1,
+  "length": 2,
   "start": "2026-11-30",
-  "end": "2026-11-30"
+  "end": "2026-12-01"
  },
  "longest_streak": {
   "length": 98,
@@ -77,13 +77,13 @@
   },
   {
    "month": "2026-12",
-   "total": 0
+   "total": 1
   }
  ],
  "weekday": [
   270,
   335,
-  248,
+  249,
   251,
   345,
   362,
@@ -1922,6 +1922,11 @@
   },
   {
    "date": "2026-12-01",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-02",
    "count": 0,
    "level": 0
   }
